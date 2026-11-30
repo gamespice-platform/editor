@@ -1,4 +1,4 @@
-[![Editor - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/145-gs-editor)
+[![Editor - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/editor/main/docs/banner.png)](https://moddingcommunity.com/a/145-gs-editor)
 
 In-game build mode, for Godot 4.7+. It holds the map a player is building as a document, and every place, move and remove goes through one door that checks who is allowed, which prop, where, how big, and what is left of the budget. Publishing the result is GameSpice Cloud's job. Part of the [GameSpice](https://github.com/gamespice-platform) family. It needs only [GameSpice Core](https://github.com/gamespice-platform/core).
 
