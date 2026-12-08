@@ -93,14 +93,11 @@ No shipped game vendors it yet. The example scene shows it. The whole collection
 
 ## Status
 
-GameSpice is large and still a big work in progress, in active development. A lot of it works, but it is not ready for general use yet. APIs, addon versions and layouts can change, so expect rough edges and breaking changes. No dates are promised.
+GameSpice is still a big work in progress and in active development. A lot of it works, but it is not ready yet.
 
-It is also a very large codebase: 94 public repositories in this organisation, many addons and many games built on them, and about 700 lines of code in this repo. That size is a big part of why things take time to finish and polish.
+GameSpice and the games built on it are now over 1.5 million lines of code as a whole. There is a lot to it, and that is a big part of why things take time. It is developed by one person right now, [gamemann](https://github.com/gamemann).
 
-- Works today: In-game build mode, for Godot 4.7+. It holds the map a player is building as a document, and every place, move and remove goes through one door that checks who is allowed, which prop, where, how big, and what is left of the budget.
-- Tested: headless suite `editor_selftest.tscn`.
-- Not ready: the API is still moving; the latest tag is `v0.2.0` and any tag can still bring breaking changes.
-- Problems and plans: [issue tracker](https://github.com/gamespice-platform/editor/issues).
+Expect rough edges and breaking changes. No dates are promised. Report problems on the [issue tracker](https://github.com/gamespice-platform/editor/issues).
 
 ## Licence
 
