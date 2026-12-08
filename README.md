@@ -91,11 +91,7 @@ Zee's Games is a collection of games I made on GameSpice, for demonstration and 
 
 No shipped game vendors it yet. The example scene shows it. The whole collection is at [zeesgames.com](https://zeesgames.com).
 
-## Licence
-
-MIT. See [LICENSE](LICENSE). Only the TMC back-end web infrastructure is not open source.
-
-## Status: work in progress
+## Status
 
 GameSpice is large and still a big work in progress, in active development. A lot of it works, but it is not ready for general use yet. APIs, addon versions and layouts can change, so expect rough edges and breaking changes. No dates are promised.
 
@@ -103,6 +99,9 @@ It is also a very large codebase: 94 public repositories in this organisation, m
 
 - Works today: In-game build mode, for Godot 4.7+. It holds the map a player is building as a document, and every place, move and remove goes through one door that checks who is allowed, which prop, where, how big, and what is left of the budget.
 - Tested: headless suite `editor_selftest.tscn`.
-- In use: games in Zee's Games run it on live servers.
 - Not ready: the API is still moving; the latest tag is `v0.2.0` and any tag can still bring breaking changes.
 - Problems and plans: [issue tracker](https://github.com/gamespice-platform/editor/issues).
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). Only the TMC back-end web infrastructure is not open source.
