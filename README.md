@@ -6,10 +6,23 @@ A GameSpice addon, MIT licensed and built with Claude Code, with an offline head
 
 A build mode on a shared server cannot trust the client. The document lives on the server, a client asks to change it, and the server answers with success or a reason. Nothing is clamped silently, and a hand-edited file is held to the same rules as a fresh placement when it loads.
 
-## Install
+## Install / Getting started
 
 1. Copy `addons/gs_editor/` and `addons/gs_core/` into your project.
 2. Enable GameSpice Editor in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/editor
+cp -r editor/addons/gs_editor your-project/addons/   # then enable the plugin
+```
+
+## What it does
+
+| Class | What it does |
+| --- | --- |
+| `GSEditorConfig` | Every tunable of Editor. Layered like any config: defaults, `cfg/addon/gs_editor/*.yml`, the game tier, `GS_EDITOR_*` environment, then `--editor-*` flags. |
+| `GSEditorDocument` | A map document under construction: the items a build mode has placed, and the one door every edit goes through. |
+| `GSEditorPermissions` | Who may change a document. The server asks this before every edit; a client's own check is only a hint. |
 
 ## Quick start
 
